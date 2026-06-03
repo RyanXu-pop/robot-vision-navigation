@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Local configuration
+config.yaml
+*.local.*
+.env
+.env.*
+
+# Logs and generated outputs
+logs/
+*.log
+outputs/
+build/
+dist/
+
+# Large model files and generated model folders
+Model/
+models/
+checkpoints/
+*.safetensors
+*.pth
+*.pt
+*.onnx
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
