@@ -1,0 +1,22 @@
+PySide6==6.5.0
+paramiko==3.4.0
+matplotlib==3.7.0
+numpy==1.24.0
+scipy==1.10.0
+pandas==2.0.0
+pyyaml==6.0
+paho-mqtt==1.6.1
+torch
+torchvision
+opencv-python
+transformers>=4.37.0
+qwen-vl-utils
+bitsandbytes
+Pillow
+pathfinding
+# Depth-Anything-V2: 需要从 GitHub 安装
+# pip install git+https://github.com/DepthAnything/Depth-Anything-V2.git
+# Optional for nav_project/sim_main.py AI2-THOR simulation:
+# ai2thor
+# Optional MoGe backend is intentionally not pinned here because local install
+# methods vary by release/checkpoint source.

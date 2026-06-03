@@ -1,0 +1,17 @@
+{
+  "episodes": [
+    {
+      "success": false,
+      "collision_count": 0,
+      "steps": 3,
+      "path_length": 0.0,
+      "final_distance": 8.139410298049853,
+      "elapsed_sec": 0.14928269386291504,
+      "scene": "FloorPlan1",
+      "goal_text": "go to the sofa"
+    }
+  ],
+  "success_rate": 0.0,
+  "collision_rate": 0.0,
+  "avg_steps": 3.0
+}

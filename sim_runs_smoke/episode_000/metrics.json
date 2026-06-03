@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "collision_count": 3,
+  "steps": 3,
+  "path_length": 0.0,
+  "final_distance": 10.259142264341596,
+  "elapsed_sec": 0.13463377952575684,
+  "scene": "FloorPlan1",
+  "goal_text": "go to the sofa"
+}
